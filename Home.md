@@ -8,7 +8,7 @@ Here is a screenshot of the installer crash with "AxSetup.exe has stopped workin
 
 And if you open the setup logs for further inspection, you will see it ends while trying to setup the SSRS bits. Here is an excerpt from the install log:
 
-2017-07-05 11:30:56Z  Setting the SQL Server Reporting Services service account to the Microsoft Dynamics AX .Net Business Connector account.
+2017-07-05 11:30:56Z  Setting the SQL Server Reporting Services service account to the [Microsoft dynamics AX training](https://mindmajix.com/microsoft-dynamics-ax-training) .Net Business Connector account.
 2017-07-05 11:30:56Z  Generating database rights script.
 2017-07-05 11:30:56Z  Opening connection to the database using the connection string server=SERVER\INSTANCE;Integrated Security=SSPI.
 2017-07-05 11:30:56Z  Writing the database rights script to C:\Users\USERID\AppData\Local\Temp\3\tmpADC0.tmp.
